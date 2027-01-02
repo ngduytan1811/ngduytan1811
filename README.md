@@ -2,15 +2,29 @@
   <img src="./assets/header.svg" width="100%" alt="Nguyen Duy Tan — Full-stack Engineer and Team Lead" />
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<br/>
 
-### `// tech stack`
+### `// core focus`
 
-<div align="center">
-  <img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack" />
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=dotnet,cs,nodejs,ts,angular,react,postgres,docker,nginx,linux,git,azure&theme=dark" alt="Tech Icons" />
-</div>
+<table>
+<tr>
+<td width="33%" valign="top">
+<strong>› architect</strong><br/><br/>
+<strong>System Architecture</strong><br/>
+Designing Clean Architecture backends, YARP API gateways, Keycloak JWT auth, and multi-tenant services.
+</td>
+<td width="33%" valign="top">
+<strong>› lead</strong><br/><br/>
+<strong>Technical Leadership</strong><br/>
+Guiding technical decisions, planning sprints, enforcing code quality, and mentoring software engineers.
+</td>
+<td width="33%" valign="top">
+<strong>› ship</strong><br/><br/>
+<strong>End-to-End Delivery</strong><br/>
+Building web products from database schema to Ubuntu VPS, Docker, Nginx, and Azure DevOps pipelines.
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -29,11 +43,23 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### `// engineering principles`
+### `// tech stack`
 
-- **Code First & Strongly-Typed** — Version-controlled schemas, Angular Signals/Typed Forms, and strict `.editorconfig` rules.
-- **Modular & Maintainable** — Clean Architecture and DRY patterns tailored for real-world team collaboration.
-- **Security by Isolation** — Keeping sensitive business credentials inside encrypted internal storage rather than external identity providers.
+<div align="center">
+  <img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=dotnet,cs,nodejs,ts,angular,react,postgres,docker,nginx,linux,git,azure&theme=dark" alt="Tech Icons" />
+</div>
+
+<br/>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### `// current focus`
+
+<div align="center">
+  <img src="./assets/current-focus.svg" width="100%" alt="Current Focus" />
+</div>
 
 <br/>
 
@@ -41,11 +67,39 @@
 
 ### `// connect`
 
+<table>
+<tr>
+<td width="25%" align="center">
+<br/>
+<strong><code>01</code> // WEB</strong><br/><br/>
+<a href="https://tnnova.vn"><strong>PWY Technology</strong></a><br/>
+<sub>tnnova.vn</sub>
+<br/><br/>
+</td>
+<td width="25%" align="center">
+<br/>
+<strong><code>02</code> // EMAIL</strong><br/><br/>
+<a href="mailto:ngduytan1811@gmail.com"><strong>Send Email</strong></a><br/>
+<sub>ngduytan1811@gmail.com</sub>
+<br/><br/>
+</td>
+<td width="25%" align="center">
+<br/>
+<strong><code>03</code> // LINKEDIN</strong><br/><br/>
+<a href="https://www.linkedin.com/in/nguyen-duy-tan-b6175419a"><strong>LinkedIn</strong></a><br/>
+<sub>nguyen-duy-tan</sub>
+<br/><br/>
+</td>
+<td width="25%" align="center">
+<br/>
+<strong><code>04</code> // GITHUB</strong><br/><br/>
+<a href="https://github.com/ngduytan1811"><strong>@ngduytan1811</strong></a><br/>
+<sub>github.com/ngduytan1811</sub>
+<br/><br/>
+</td>
+</tr>
+</table>
+
 <div align="center">
-  <a href="https://tnnova.vn">PWY Technology</a> &nbsp;·&nbsp;
-  <a href="mailto:ngduytan1811@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/nguyen-duy-tan-b6175419a">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://github.com/ngduytan1811">GitHub</a> &nbsp;·&nbsp;
-  <br/><br/>
-  <sub>Building reliable systems, one commit at a time.</sub>
+  <sub><code>SYS.STATUS: ONLINE</code> &nbsp;·&nbsp; Building reliable systems, one commit at a time.</sub>
 </div>
