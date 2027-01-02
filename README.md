@@ -32,9 +32,3 @@
 </p>
 
 <br/>
-
-<div align="center">
-  <sub><code>SYS.STATUS: ONLINE</code> &nbsp;·&nbsp; Building reliable systems, one commit at a time.</sub>
-</div>
-
-<br/>
