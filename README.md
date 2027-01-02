@@ -4,7 +4,7 @@
 
 <br/>
 
-### `// core focus`
+<img src="https://img.shields.io/badge/01-CORE_FOCUS-161B22?style=flat-square&labelColor=FF3D5A" alt="Core Focus" />
 
 <div align="center">
   <img src="./assets/core-focus.svg" width="100%" alt="Core Focus" />
@@ -51,30 +51,18 @@
 
 ### `// connect`
 
-<table>
-<tr>
-<td width="25%" valign="top">
-<sub><code>01 // WEB</code></sub><br/><br/>
-<a href="https://tnnova.vn"><strong>PWY Technology</strong></a><br/>
-<sub>tnnova.vn</sub>
-</td>
-<td width="25%" valign="top">
-<sub><code>02 // EMAIL</code></sub><br/><br/>
-<a href="mailto:ngduytan1811@gmail.com"><strong>Send Email</strong></a><br/>
-<sub>ngduytan1811@gmail.com</sub>
-</td>
-<td width="25%" valign="top">
-<sub><code>03 // LINKEDIN</code></sub><br/><br/>
-<a href="https://www.linkedin.com/in/nguyen-duy-tan-b6175419a"><strong>LinkedIn</strong></a><br/>
-<sub>nguyen-duy-tan</sub>
-</td>
-<td width="25%" valign="top">
-<sub><code>04 // GITHUB</code></sub><br/><br/>
-<a href="https://github.com/ngduytan1811"><strong>@ngduytan1811</strong></a><br/>
-<sub>github.com/ngduytan1811</sub>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://tnnova.vn"><img src="./assets/connect-web.svg" width="24.2%" alt="PWY Technology" /></a>
+  <a href="mailto:ngduytan1811@gmail.com"><img src="./assets/connect-email.svg" width="24.2%" alt="Send Email" /></a>
+  <a href="https://www.linkedin.com/in/nguyen-duy-tan-b6175419a"><img src="./assets/connect-linkedin.svg" width="24.2%" alt="LinkedIn" /></a>
+  <a href="https://github.com/ngduytan1811"><img src="./assets/connect-github.svg" width="24.2%" alt="GitHub" /></a>
+</p>
+
+<br/>
+
+<div align="center">
+  <sub><code>SYS.STATUS: ONLINE</code> &nbsp;·&nbsp; Building reliable systems, one commit at a time.</sub>
+</div>
 
 <br/>
 
