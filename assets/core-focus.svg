@@ -3,35 +3,46 @@
     <pattern id="grid-core" width="30" height="30" patternUnits="userSpaceOnUse">
       <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1B212B" stroke-width="1" />
     </pattern>
+    <style>
+      .c1 { animation: cardIn 0.7s ease-out 0.05s both; }
+      .c2 { animation: cardIn 0.7s ease-out 0.2s both; }
+      .c3 { animation: cardIn 0.7s ease-out 0.35s both; }
+      .blink { animation: blink 1.8s step-end infinite; }
+      @keyframes cardIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.25; }
+      }
+    </style>
   </defs>
 
   <rect width="1200" height="184" rx="10" fill="#0D1117" />
   <rect width="1200" height="184" rx="10" fill="url(#grid-core)" />
 
-  
-  <g transform="translate(0, 8)">
+  <g class="c1" transform="translate(0, 8)">
     <rect width="380" height="168" rx="8" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1.2" />
-    <text x="24" y="36" fill="#FF3D5A" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1">› architect</text>
+    <text x="24" y="36" fill="#FF3D5A" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1"><tspan class="blink">›</tspan> architect</text>
     <text x="24" y="68" fill="#E6EDF3" font-family="&#39;Inter&#39;, ui-sans-serif, sans-serif" font-size="16" font-weight="700">System Architecture</text>
     <text x="24" y="96" fill="#8B949E" font-family="&#39;Inter&#39;, ui-sans-serif, sans-serif" font-size="13.5">Designing Clean Architecture backends, YARP API</text>
     <text x="24" y="118" fill="#8B949E" font-family="&#39;Inter&#39;, ui-sans-serif, sans-serif" font-size="13.5">gateways, Keycloak JWT auth, and multi-tenant</text>
     <text x="24" y="140" fill="#8B949E" font-family="&#39;Inter&#39;, ui-sans-serif, sans-serif" font-size="13.5">services.</text>
   </g>
 
-  
-  <g transform="translate(410, 8)">
+  <g class="c2" transform="translate(410, 8)">
     <rect width="380" height="168" rx="8" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1.2" />
-    <text x="24" y="36" fill="#FF3D5A" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1">› lead</text>
+    <text x="24" y="36" fill="#FF3D5A" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1"><tspan class="blink">›</tspan> lead</text>
     <text x="24" y="68" fill="#E6EDF3" font-family="&#39;Inter&#39;, ui-sans-serif, sans-serif" font-size="16" font-weight="700">Technical Leadership</text>
     <text x="24" y="96" fill="#8B949E" font-family="&#39;Inter&#39;, ui-sans-serif, sans-serif" font-size="13.5">Guiding technical decisions, planning sprints,</text>
     <text x="24" y="118" fill="#8B949E" font-family="&#39;Inter&#39;, ui-sans-serif, sans-serif" font-size="13.5">enforcing code quality, and mentoring software</text>
     <text x="24" y="140" fill="#8B949E" font-family="&#39;Inter&#39;, ui-sans-serif, sans-serif" font-size="13.5">engineers.</text>
   </g>
 
-  
-  <g transform="translate(820, 8)">
+  <g class="c3" transform="translate(820, 8)">
     <rect width="380" height="168" rx="8" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1.2" />
-    <text x="24" y="36" fill="#FF3D5A" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1">› ship</text>
+    <text x="24" y="36" fill="#FF3D5A" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1"><tspan class="blink">›</tspan> ship</text>
     <text x="24" y="68" fill="#E6EDF3" font-family="&#39;Inter&#39;, ui-sans-serif, sans-serif" font-size="16" font-weight="700">End-to-End Delivery</text>
     <text x="24" y="96" fill="#8B949E" font-family="&#39;Inter&#39;, ui-sans-serif, sans-serif" font-size="13.5">Building web products from database schema to</text>
     <text x="24" y="118" fill="#8B949E" font-family="&#39;Inter&#39;, ui-sans-serif, sans-serif" font-size="13.5">Ubuntu VPS, Docker, Nginx, and Azure DevOps</text>
