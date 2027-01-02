@@ -90,7 +90,7 @@
 
     
     <text x="42" y="274" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.5">
-      SYS // PROFILE.BLUEPRINT
+     
     </text>
     <circle class="pulse-ring" cx="1096" cy="270" r="4" fill="#3FB950" />
     <circle class="pulse" cx="1096" cy="270" r="4" fill="#3FB950" />
