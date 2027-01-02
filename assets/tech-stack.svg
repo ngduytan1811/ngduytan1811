@@ -1,113 +1,107 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300" role="img" aria-label="Tech Stack">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="100%" height="326" role="img" aria-label="Tech Stack">
   <defs>
-    <pattern id="grid-sm" width="30" height="30" patternUnits="userSpaceOnUse">
+    <pattern id="grid-ts" width="30" height="30" patternUnits="userSpaceOnUse">
       <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1B212B" stroke-width="1" />
     </pattern>
   </defs>
 
-  
-  <rect width="1200" height="300" rx="10" fill="#0D1117" />
-  <rect width="1200" height="300" rx="10" fill="url(#grid-sm)" />
-  <rect x="1" y="1" width="1198" height="298" rx="9" fill="none" stroke="#30363D" stroke-width="1.5" />
+  <rect width="1200" height="326" rx="10" fill="#0D1117" />
+  <rect width="1200" height="326" rx="10" fill="url(#grid-ts)" />
+  <rect x="1" y="1" width="1198" height="324" rx="9" fill="none" stroke="#30363D" stroke-width="1.5" />
 
   
   <g transform="translate(24, 24)">
-    <rect width="276" height="252" rx="8" fill="#161B22" fill-opacity="0.88" stroke="#30363D" stroke-width="1.2" />
-    <path d="M 0 18 L 0 0 L 18 0" fill="none" stroke="#FF3D5A" stroke-width="2" />
-    <text x="20" y="34" fill="#FF3D5A" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.5">01 // BACKEND</text>
-    <line x1="20" y1="48" x2="256" y2="48" stroke="#30363D" stroke-width="1" />
+    <text x="8" y="20" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.2">01 // BACKEND</text>
+    <g transform="translate(0, 34)">
+      <rect width="276" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="21" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">.NET 8 / C#</text>
 
-    <rect x="20" y="68" width="110" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="75" y="88" text-anchor="middle" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">.NET 8 / C#</text>
+      <rect y="40" width="276" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="61" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">ASP.NET Core</text>
 
-    <rect x="142" y="68" width="114" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="199" y="88" text-anchor="middle" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">ASP.NET Core</text>
+      <rect y="80" width="276" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="101" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Node.js</text>
 
-    <rect x="20" y="110" width="94" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="67" y="130" text-anchor="middle" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Node.js</text>
+      <rect y="120" width="276" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="141" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Express / TS</text>
 
-    <rect x="126" y="110" width="130" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="191" y="130" text-anchor="middle" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Express / TS</text>
+      <rect y="160" width="276" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="181" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">YARP · Hangfire</text>
 
-    <rect x="20" y="152" width="236" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="138" y="172" text-anchor="middle" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="11.5">YARP · Hangfire · Keycloak</text>
-
-    <rect x="20" y="194" width="236" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="138" y="214" text-anchor="middle" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="11.5">EF Core · Sequelize</text>
+      <rect y="200" width="276" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="221" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">EF Core · Sequelize</text>
+    </g>
   </g>
 
   
-  <g transform="translate(316, 24)">
-    <rect width="276" height="252" rx="8" fill="#161B22" fill-opacity="0.88" stroke="#30363D" stroke-width="1.2" />
-    <path d="M 0 18 L 0 0 L 18 0" fill="none" stroke="#FF3D5A" stroke-width="2" />
-    <text x="20" y="34" fill="#FF3D5A" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.5">02 // FRONTEND</text>
-    <line x1="20" y1="48" x2="256" y2="48" stroke="#30363D" stroke-width="1" />
+  <line x1="312" y1="24" x2="312" y2="298" stroke="#30363D" stroke-width="1" />
 
-    <rect x="20" y="68" width="122" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="81" y="88" text-anchor="middle" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Angular 17–20</text>
+  
+  <g transform="translate(324, 24)">
+    <text x="8" y="20" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.2">02 // FRONTEND</text>
+    <g transform="translate(0, 34)">
+      <rect width="276" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="21" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Angular 17–20</text>
 
-    <rect x="154" y="68" width="102" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="205" y="88" text-anchor="middle" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">TypeScript</text>
+      <rect y="40" width="276" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="61" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">TypeScript</text>
 
-    <rect x="20" y="110" width="108" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="74" y="130" text-anchor="middle" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">ReactJS</text>
+      <rect y="80" width="276" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="101" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">ReactJS</text>
 
-    <rect x="140" y="110" width="116" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="198" y="130" text-anchor="middle" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Next.js</text>
+      <rect y="120" width="276" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="141" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Next.js</text>
 
-    <rect x="20" y="152" width="236" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="138" y="172" text-anchor="middle" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="11.5">Signals · Typed Forms</text>
+      <rect y="160" width="276" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="181" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Signals · Typed Forms</text>
 
-    <rect x="20" y="194" width="236" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="138" y="214" text-anchor="middle" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="11.5">Tailwind CSS · PrimeNG</text>
+      <rect y="200" width="276" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="221" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Tailwind CSS</text>
+    </g>
   </g>
 
   
-  <g transform="translate(608, 24)">
-    <rect width="276" height="252" rx="8" fill="#161B22" fill-opacity="0.88" stroke="#30363D" stroke-width="1.2" />
-    <path d="M 0 18 L 0 0 L 18 0" fill="none" stroke="#FF3D5A" stroke-width="2" />
-    <text x="20" y="34" fill="#FF3D5A" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.5">03 // DATA &amp; STORAGE</text>
-    <line x1="20" y1="48" x2="256" y2="48" stroke="#30363D" stroke-width="1" />
+  <line x1="612" y1="24" x2="612" y2="298" stroke="#30363D" stroke-width="1" />
 
-    <rect x="20" y="68" width="132" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="86" y="88" text-anchor="middle" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">PostgreSQL 18</text>
+  
+  <g transform="translate(624, 24)">
+    <text x="8" y="20" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.2">03 // DATA &amp; STORAGE</text>
+    <g transform="translate(0, 34)">
+      <rect width="276" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="21" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">PostgreSQL 18</text>
 
-    <rect x="164" y="68" width="92" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="210" y="88" text-anchor="middle" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">SQL Server</text>
+      <rect y="40" width="276" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="61" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">SQL Server</text>
 
-    <rect x="20" y="110" width="110" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="75" y="130" text-anchor="middle" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">MinIO S3</text>
+      <rect y="80" width="276" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="101" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">MinIO S3</text>
 
-    <rect x="142" y="110" width="114" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="199" y="130" text-anchor="middle" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Code First</text>
-
-    <rect x="20" y="152" width="236" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="138" y="172" text-anchor="middle" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="11.5">Multi-tenant Schema Design</text>
+      <rect y="120" width="276" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="141" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Multi-tenant Schema Design</text>
+    </g>
   </g>
 
   
-  <g transform="translate(900, 24)">
-    <rect width="276" height="252" rx="8" fill="#161B22" fill-opacity="0.88" stroke="#30363D" stroke-width="1.2" />
-    <path d="M 0 18 L 0 0 L 18 0" fill="none" stroke="#FF3D5A" stroke-width="2" />
-    <text x="20" y="34" fill="#FF3D5A" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.5">04 // INFRA &amp; DEVOPS</text>
-    <line x1="20" y1="48" x2="256" y2="48" stroke="#30363D" stroke-width="1" />
+  <line x1="912" y1="24" x2="912" y2="298" stroke="#30363D" stroke-width="1" />
 
-    <rect x="20" y="68" width="102" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="71" y="88" text-anchor="middle" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Docker</text>
+  
+  <g transform="translate(924, 24)">
+    <text x="8" y="20" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.2">04 // INFRA &amp; DEVOPS</text>
+    <g transform="translate(0, 34)">
+      <rect width="252" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="21" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Docker</text>
 
-    <rect x="134" y="68" width="122" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="195" y="88" text-anchor="middle" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Ubuntu / Linux</text>
+      <rect y="40" width="252" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="61" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Ubuntu / Linux</text>
 
-    <rect x="20" y="110" width="102" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="71" y="130" text-anchor="middle" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Nginx</text>
+      <rect y="80" width="252" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="101" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Nginx</text>
 
-    <rect x="134" y="110" width="122" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="195" y="130" text-anchor="middle" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Azure DevOps</text>
+      <rect y="120" width="252" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="141" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Azure DevOps</text>
 
-    <rect x="20" y="152" width="236" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="138" y="172" text-anchor="middle" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="11.5">Cloudflare Tunnel · PM2</text>
-
-    <rect x="20" y="194" width="236" height="30" rx="5" fill="#0D1117" stroke="#30363D" />
-    <text x="138" y="214" text-anchor="middle" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="11.5">Systemd · Git · CI/CD</text>
+      <rect y="160" width="252" height="32" rx="5" fill="#161B22" stroke="#30363D" />
+      <text x="14" y="181" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">Cloudflare Tunnel</text>
+    </g>
   </g>
 </svg>
