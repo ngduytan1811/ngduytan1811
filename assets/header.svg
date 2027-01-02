@@ -1,62 +1,101 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" role="img" aria-label="Nguyen Duy Tan — Full-stack Engineer and Team Lead">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300" role="img" aria-label="Nguyen Duy Tan — Full-stack Engineer and Team Lead">
   <defs>
-    
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E242E" stroke-width="1" />
+    <pattern id="grid-h" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1A2029" stroke-width="1" />
     </pattern>
-    <radialGradient id="glow" cx="50%" cy="50%" r="55%">
-      <stop offset="0%" stop-color="#FF3D5A" stop-opacity="0.10" />
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
-    </radialGradient>
+    <linearGradient id="scan-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF3D5A" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FF3D5A" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#FF3D5A" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="frame-clip">
+      <rect width="1200" height="300" rx="10" />
+    </clipPath>
+    <style>
+      .pulse {
+        animation: pulse 2s ease-in-out infinite;
+        transform-origin: 1096px 270px;
+      }
+      .pulse-ring {
+        animation: ring 2s ease-out infinite;
+        transform-origin: 1096px 270px;
+      }
+      .scan {
+        animation: scan 6s linear infinite;
+      }
+      .fade-up {
+        animation: fadeUp 0.9s ease-out both;
+      }
+      .fade-up-d {
+        animation: fadeUp 0.9s ease-out 0.25s both;
+      }
+      .bracket {
+        animation: bracketGlow 4s ease-in-out infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+      @keyframes ring {
+        0% { transform: scale(1); opacity: 0.7; }
+        100% { transform: scale(3.2); opacity: 0; }
+      }
+      @keyframes scan {
+        0% { transform: translateY(-90px); }
+        100% { transform: translateY(310px); }
+      }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes bracketGlow {
+        0%, 100% { stroke: #484F58; }
+        50% { stroke: #FF3D5A; }
+      }
+    </style>
   </defs>
 
-  
-  <rect width="1200" height="320" rx="12" fill="#0D1117" />
-  <rect width="1200" height="320" rx="12" fill="url(#grid)" />
-  <rect width="1200" height="320" rx="12" fill="url(#glow)" />
+  <g clip-path="url(#frame-clip)">
+    
+    <rect width="1200" height="300" rx="10" fill="#0D1117" />
+    <rect width="1200" height="300" rx="10" fill="url(#grid-h)" />
 
-  
-  <rect x="24" y="24" width="1152" height="272" rx="8" fill="#161B22" fill-opacity="0.55" stroke="#30363D" stroke-width="1.5" />
+    
+    <rect class="scan" x="0" y="0" width="1200" height="72" fill="url(#scan-grad)" />
 
-  
-  
-  <path d="M 48 80 L 48 48 L 80 48" fill="none" stroke="#FF3D5A" stroke-width="2" stroke-linecap="square" />
-  <line x1="48" y1="60" x2="64" y2="60" stroke="#30363D" stroke-width="1" />
-  
-  <path d="M 1120 48 L 1152 48 L 1152 80" fill="none" stroke="#FF3D5A" stroke-width="2" stroke-linecap="square" />
-  <line x1="1136" y1="60" x2="1152" y2="60" stroke="#30363D" stroke-width="1" />
-  
-  <path d="M 48 240 L 48 272 L 80 272" fill="none" stroke="#FF3D5A" stroke-width="2" stroke-linecap="square" />
-  <line x1="48" y1="260" x2="64" y2="260" stroke="#30363D" stroke-width="1" />
-  
-  <path d="M 1120 272 L 1152 272 L 1152 240" fill="none" stroke="#FF3D5A" stroke-width="2" stroke-linecap="square" />
-  <line x1="1136" y1="260" x2="1152" y2="260" stroke="#30363D" stroke-width="1" />
+    
+    <rect x="1" y="1" width="1198" height="298" rx="9" fill="none" stroke="#30363D" stroke-width="1.5" />
 
-  
-  <text x="80" y="72" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2">
-    SYS // PROFILE.BLUEPRINT
-  </text>
-  <circle cx="1050" cy="68" r="4" fill="#FF3D5A" />
-  <text x="1064" y="72" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.5">
-    ONLINE
-  </text>
+    
+    <line x1="28" y1="244" x2="1172" y2="244" stroke="#30363D" stroke-width="1" />
 
-  
-  <text x="600" y="155" text-anchor="middle" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="52" font-weight="700" letter-spacing="4">
-    NGUYEN DUY TAN
-  </text>
+    
+    <path class="bracket" d="M 300 60 L 274 60 L 274 196 L 300 196" fill="none" stroke="#484F58" stroke-width="2" />
+    <path class="bracket" d="M 900 60 L 926 60 L 926 196 L 900 196" fill="none" stroke="#484F58" stroke-width="2" />
 
-  
-  <text x="600" y="198" text-anchor="middle" fill="#FF3D5A" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" letter-spacing="4">
-    FULL-STACK ENGINEER
-  </text>
+    
+    <text class="fade-up" x="600" y="114" text-anchor="middle" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="48" font-weight="700" letter-spacing="4">
+      NGUYEN DUY TAN
+    </text>
 
-  
-  <line x1="420" y1="224" x2="780" y2="224" stroke="#30363D" stroke-width="1" />
-  <circle cx="600" cy="224" r="3" fill="#FF3D5A" />
+    
+    <text class="fade-up-d" x="600" y="150" text-anchor="middle" fill="#C9D1D9" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="3.5">
+      FULL-STACK ENGINEER
+    </text>
 
-  
-  <text x="600" y="254" text-anchor="middle" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1.2">
-    Vietnam  ·  .NET  ·  Node.js  ·  Angular  ·  PostgreSQL
-  </text>
+    
+    <text class="fade-up-d" x="600" y="182" text-anchor="middle" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.2">
+      Vietnam  ·  .NET 8  ·  Node.js  ·  Angular  ·  PostgreSQL
+    </text>
+
+    
+    <text x="42" y="274" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.5">
+      SYS // PROFILE.BLUEPRINT
+    </text>
+    <circle class="pulse-ring" cx="1096" cy="270" r="4" fill="#3FB950" />
+    <circle class="pulse" cx="1096" cy="270" r="4" fill="#3FB950" />
+    <text x="1110" y="274" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.5">
+      ONLINE
+    </text>
+  </g>
 </svg>
