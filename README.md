@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/01-CORE_FOCUS-161B22?style=flat-square&labelColor=FF3D5A" alt="Core Focus" />
+<img src="./assets/title-core.svg" width="100%" alt="01 Core Focus" />
 
 <div align="center">
   <img src="./assets/core-focus.svg" width="100%" alt="Core Focus" />
@@ -12,9 +12,7 @@
 
 <br/>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-### `// featured projects`
+<img src="./assets/title-projects.svg" width="100%" alt="02 Featured Projects" />
 
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
@@ -25,9 +23,7 @@
 
 <br/>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-### `// tech stack`
+<img src="./assets/title-stack.svg" width="100%" alt="03 Tech Stack" />
 
 <div align="center">
   <img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack" />
@@ -37,9 +33,7 @@
 
 <br/>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-### `// current focus`
+<img src="./assets/title-focus.svg" width="100%" alt="04 Current Focus" />
 
 <div align="center">
   <img src="./assets/current-focus.svg" width="100%" alt="Current Focus" />
@@ -47,9 +41,7 @@
 
 <br/>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-### `// connect`
+<img src="./assets/title-connect.svg" width="100%" alt="05 Connect" />
 
 <p align="center">
   <a href="https://tnnova.vn"><img src="./assets/connect-web.svg" width="24.2%" alt="PWY Technology" /></a>
