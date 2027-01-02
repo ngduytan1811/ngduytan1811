@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-labelledby="t">
+  <title id="t">Duy Tan avatar placeholder</title>
+  <rect width="400" height="400" fill="#17191e"/>
+  <circle cx="200" cy="145" r="78" fill="#55565c"/>
+  <path d="M70 400 C82 270 130 235 200 235 C270 235 318 270 330 400 Z" fill="#41434a"/>
+  <path d="M125 132 C130 50 270 50 275 132 C255 95 222 86 190 98 C165 108 145 124 125 132Z" fill="#24252a"/>
+  <text x="200" y="365" text-anchor="middle" fill="#b8b8bd" font-family="Arial, sans-serif" font-size="18" letter-spacing="3">REPLACE AVATAR</text>
+</svg>
