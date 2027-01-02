@@ -79,13 +79,13 @@
     </text>
 
     
-    <text class="fade-up-d" x="600" y="150" text-anchor="middle" fill="#C9D1D9" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="3.5">
+    <text class="fade-up-d" stroke="#FF3D5A" x="600" y="150" text-anchor="middle" fill="#C9D1D9" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="3.5">
       FULL-STACK ENGINEER
     </text>
 
     
     <text class="fade-up-d" x="600" y="182" text-anchor="middle" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.2">
-      Vietnam  ·  .NET 8  ·  Node.js  ·  Angular  ·  PostgreSQL
+      Vietnam  ·  .NET 10  ·  Node.js  ·  Angular  ·  PostgreSQL
     </text>
 
     
