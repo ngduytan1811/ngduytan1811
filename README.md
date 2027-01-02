@@ -6,25 +6,9 @@
 
 ### `// core focus`
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<strong>› architect</strong><br/><br/>
-<strong>System Architecture</strong><br/>
-Designing Clean Architecture backends, YARP API gateways, Keycloak JWT auth, and multi-tenant services.
-</td>
-<td width="33%" valign="top">
-<strong>› lead</strong><br/><br/>
-<strong>Technical Leadership</strong><br/>
-Guiding technical decisions, planning sprints, enforcing code quality, and mentoring software engineers.
-</td>
-<td width="33%" valign="top">
-<strong>› ship</strong><br/><br/>
-<strong>End-to-End Delivery</strong><br/>
-Building web products from database schema to Ubuntu VPS, Docker, Nginx, and Azure DevOps pipelines.
-</td>
-</tr>
-</table>
+<div align="center">
+  <img src="./assets/core-focus.svg" width="100%" alt="Core Focus" />
+</div>
 
 <br/>
 
@@ -69,36 +53,30 @@ Building web products from database schema to Ubuntu VPS, Docker, Nginx, and Azu
 
 <table>
 <tr>
-<td width="25%" align="center">
-<br/>
-<strong><code>01</code> // WEB</strong><br/><br/>
+<td width="25%" valign="top">
+<sub><code>01 // WEB</code></sub><br/><br/>
 <a href="https://tnnova.vn"><strong>PWY Technology</strong></a><br/>
 <sub>tnnova.vn</sub>
-<br/><br/>
 </td>
-<td width="25%" align="center">
-<br/>
-<strong><code>02</code> // EMAIL</strong><br/><br/>
+<td width="25%" valign="top">
+<sub><code>02 // EMAIL</code></sub><br/><br/>
 <a href="mailto:ngduytan1811@gmail.com"><strong>Send Email</strong></a><br/>
 <sub>ngduytan1811@gmail.com</sub>
-<br/><br/>
 </td>
-<td width="25%" align="center">
-<br/>
-<strong><code>03</code> // LINKEDIN</strong><br/><br/>
+<td width="25%" valign="top">
+<sub><code>03 // LINKEDIN</code></sub><br/><br/>
 <a href="https://www.linkedin.com/in/nguyen-duy-tan-b6175419a"><strong>LinkedIn</strong></a><br/>
 <sub>nguyen-duy-tan</sub>
-<br/><br/>
 </td>
-<td width="25%" align="center">
-<br/>
-<strong><code>04</code> // GITHUB</strong><br/><br/>
+<td width="25%" valign="top">
+<sub><code>04 // GITHUB</code></sub><br/><br/>
 <a href="https://github.com/ngduytan1811"><strong>@ngduytan1811</strong></a><br/>
 <sub>github.com/ngduytan1811</sub>
-<br/><br/>
 </td>
 </tr>
 </table>
+
+<br/>
 
 <div align="center">
   <sub><code>SYS.STATUS: ONLINE</code> &nbsp;·&nbsp; Building reliable systems, one commit at a time.</sub>
