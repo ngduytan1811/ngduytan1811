@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 116" width="100%" height="116" role="img" aria-label="LinkedIn">
+  <defs>
+    <pattern id="g3" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1B212B" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="290" height="116" rx="8" fill="#161B22" />
+  <rect width="290" height="116" rx="8" fill="url(#g3)" />
+  <rect x="1" y="1" width="288" height="114" rx="7" fill="none" stroke="#30363D" stroke-width="1.2" />
+  <text x="20" y="34" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.2">03 // LINKEDIN</text>
+  <text x="20" y="66" fill="#E6EDF3" font-family="&#39;Inter&#39;, ui-sans-serif, sans-serif" font-size="16" font-weight="700">LinkedIn</text>
+  <text x="20" y="90" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">nguyen-duy-tan</text>
+</svg>
