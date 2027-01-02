@@ -10,4 +10,12 @@
   <text x="20" y="34" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.2">01 // WEB</text>
   <text x="20" y="66" fill="#E6EDF3" font-family="&#39;Inter&#39;, ui-sans-serif, sans-serif" font-size="16" font-weight="700">PWY Technology</text>
   <text x="20" y="90" fill="#8B949E" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12">tnnova.vn</text>
+  <style>
+  .led { animation: ledPulse 2.2s ease-in-out infinite; }
+  @keyframes ledPulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.25; }
+  }
+</style>
+<circle class="led" cx="268" cy="28" r="3" fill="#FF3D5A"/>
 </svg>
