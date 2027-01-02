@@ -1,74 +1,51 @@
 <div align="center">
+  <img src="./assets/header.svg" width="100%" alt="Nguyen Duy Tan — Full-stack Engineer and Team Lead" />
+</div>
 
-<img src="./assets/hero.svg" width="100%" alt="Duy Tan — Full-stack Engineer and Team Lead" />
+<img src="./assets/divider.svg" width="100%" alt="" />
 
+### `// tech stack`
+
+<div align="center">
+  <img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=dotnet,cs,nodejs,ts,angular,react,postgres,docker,nginx,linux,git,azure&theme=dark" alt="Tech Icons" />
 </div>
 
 <br/>
 
-<img src="./assets/rule.svg" width="100%" alt="" />
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-### `// what i do`
+### `// featured projects`
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**› engineer**
-
-**Engineering & Architecture**
-
-Building reliable backend services, well-structured APIs, and maintainable applications.
-
-</td>
-<td width="33%" valign="top">
-
-**› lead**
-
-**Technical Leadership**
-
-Guiding technical decisions, supporting developers, and helping teams deliver quality software.
-
-</td>
-<td width="33%" valign="top">
-
-**› builder**
-
-**Product Engineering**
-
-Turning business requirements into practical, scalable web products from end to end.
-
-</td>
-</tr>
-</table>
+| Project | Stack | Highlights |
+| :--- | :--- | :--- |
+| **AMFS / AMF Seller** | `.NET 8` · `Angular` · `YARP` · `Hangfire` | Enterprise platform with Keycloak JWT, automated e-invoice signing, and PostgreSQL migration. |
+| **HMS** | `.NET 8` · `Angular 20` · `PostgreSQL` | Multi-tenant Hotel Management System deployed on `dev-lork.online`. |
+| **Future Bot** | `Node.js` · `ReactJS` · `Telegram API` | Automated Binance Futures trading engine with real-time operational dashboard. |
+| **Lost Weight** | `Node.js` · `Express` · `Sequelize` · `ReactJS` | Weight-tracking web application with SSL-secured deployment. |
 
 <br/>
 
-<img src="./assets/rule.svg" width="100%" alt="" />
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-### `// selected technologies`
+### `// engineering principles`
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=dotnet,cs,nodejs,angular,ts,js,postgres,docker,git&theme=dark" alt="Technology stack" />
-
-</div>
+- **Code First & Strongly-Typed** — Version-controlled schemas, Angular Signals/Typed Forms, and strict `.editorconfig` rules.
+- **Modular & Maintainable** — Clean Architecture and DRY patterns tailored for real-world team collaboration.
+- **Security by Isolation** — Keeping sensitive business credentials inside encrypted internal storage rather than external identity providers.
 
 <br/>
 
-<img src="./assets/rule.svg" width="100%" alt="" />
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-### `// get in touch`
+### `// connect`
 
 <div align="center">
-
-[Email](mailto:YOUR_EMAIL@example.com) &nbsp;·&nbsp;
-[LinkedIn](YOUR_LINKEDIN_URL) &nbsp;·&nbsp;
-[GitHub](https://github.com/YOUR_GITHUB_USERNAME) &nbsp;·&nbsp;
-[Portfolio](YOUR_PORTFOLIO_URL)
-
-<br/><br/>
-
-<sub>Building useful things, one commit at a time.</sub>
-
+  <a href="https://tnnova.vn">PWY Technology</a> &nbsp;·&nbsp;
+  <a href="mailto:ngduytan1811@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/nguyen-duy-tan-b6175419a">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/ngduytan1811">GitHub</a> &nbsp;·&nbsp;
+  <br/><br/>
+  <sub>Building reliable systems, one commit at a time.</sub>
 </div>
