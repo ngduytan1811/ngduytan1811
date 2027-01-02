@@ -3,32 +3,43 @@
     <pattern id="grid-cf" width="30" height="30" patternUnits="userSpaceOnUse">
       <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1B212B" stroke-width="1" />
     </pattern>
+    <style>
+      .cf1 { animation: cfIn 0.7s ease-out 0.05s both; }
+      .cf2 { animation: cfIn 0.7s ease-out 0.2s both; }
+      .cf3 { animation: cfIn 0.7s ease-out 0.35s both; }
+      .blink { animation: blink 1.8s step-end infinite; }
+      @keyframes cfIn {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.2; }
+      }
+    </style>
   </defs>
 
   <rect width="1200" height="154" rx="10" fill="#0D1117" />
   <rect width="1200" height="154" rx="10" fill="url(#grid-cf)" />
   <rect x="1" y="1" width="1198" height="152" rx="9" fill="none" stroke="#30363D" stroke-width="1.5" />
 
-  
-  <g transform="translate(24, 22)">
+  <g class="cf1" transform="translate(24, 22)">
     <rect width="368" height="110" rx="8" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1.2" />
-    <text x="20" y="34" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2"><tspan fill="#FF3D5A">›</tspan> LEADING ENGINEERING</text>
+    <text x="20" y="34" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2"><tspan class="blink" fill="#FF3D5A">›</tspan> LEADING ENGINEERING</text>
     <text x="20" y="64" fill="#8B949E" font-family="&#39;Inter&#39;, ui-sans-serif, sans-serif" font-size="13.5">Guiding sprint planning, architecture reviews, and</text>
     <text x="20" y="86" fill="#8B949E" font-family="&#39;Inter&#39;, ui-sans-serif, sans-serif" font-size="13.5">code quality standards.</text>
   </g>
 
-  
-  <g transform="translate(416, 22)">
+  <g class="cf2" transform="translate(416, 22)">
     <rect width="368" height="110" rx="8" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1.2" />
-    <text x="20" y="34" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2"><tspan fill="#FF3D5A">›</tspan> SCALABLE SAAS</text>
+    <text x="20" y="34" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2"><tspan class="blink" fill="#FF3D5A">›</tspan> SCALABLE SAAS</text>
     <text x="20" y="64" fill="#8B949E" font-family="&#39;Inter&#39;, ui-sans-serif, sans-serif" font-size="13.5">Multi-tenant backends powered by .NET 10 ·</text>
     <text x="20" y="86" fill="#8B949E" font-family="&#39;Inter&#39;, ui-sans-serif, sans-serif" font-size="13.5">PostgreSQL · Angular 22</text>
   </g>
 
-  
-  <g transform="translate(808, 22)">
+  <g class="cf3" transform="translate(808, 22)">
     <rect width="368" height="110" rx="8" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1.2" />
-    <text x="20" y="34" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2"><tspan fill="#FF3D5A">›</tspan> SELF-HOSTING &amp; DEVOPS</text>
+    <text x="20" y="34" fill="#E6EDF3" font-family="&#39;JetBrains Mono&#39;, ui-monospace, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2"><tspan class="blink" fill="#FF3D5A">›</tspan> SELF-HOSTING &amp; DEVOPS</text>
     <text x="20" y="64" fill="#8B949E" font-family="&#39;Inter&#39;, ui-sans-serif, sans-serif" font-size="13.5">Managing Ubuntu servers, Docker, Nginx reverse</text>
     <text x="20" y="86" fill="#8B949E" font-family="&#39;Inter&#39;, ui-sans-serif, sans-serif" font-size="13.5">proxies &amp; Cloudflare Tunnel.</text>
   </g>
